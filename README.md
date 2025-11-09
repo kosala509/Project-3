@@ -7,6 +7,7 @@ Let's explore some features in both Git and GitHub.
 - [x] Task 1
 - [ ] Task 2
 - [ ] Task 3
+- [ ] Task 4
 
 * [x] Task 1
 * [ ] Task 2
